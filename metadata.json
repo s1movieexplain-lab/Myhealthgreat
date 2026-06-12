@@ -1,0 +1,6 @@
+{
+  "name": "HealthCare Daily Tracker",
+  "description": "Sleek, premium health and grooming tracking dashboard with customized smart alarms, statistics, and full AI suggestion advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Re-mapping Slate to follow "Natural Tones" soft greens, sage borders and deep forest charcoals */
+  --color-slate-50: #F0F2ED;      /* Soft sage gray-green backdrop */
+  --color-slate-100: #E2E8DF;     /* Natural borders and quote boxes */
+  --color-slate-200: #CCD5C5;     /* Sage accent gray */
+  --color-slate-300: #B4C2A9;     /* Deep sage accent gray */
+  --color-slate-400: #8FA385;     /* Medium sage text & labels */
+  --color-slate-500: #6D8263;     /* Muted natural text */
+  --color-slate-600: #4A5D4B;     /* Forest-green text secondary */
+  --color-slate-700: #2D3A2E;     /* Rich dark forest slate heading */
+  --color-slate-800: #263327;     /* Deeper charcoal forest */
+  --color-slate-900: #1B241C;     /* Main background for dark-mode */
+  --color-slate-950: #121813;     /* Extreme dark mode */
+
+  /* Re-mapping Emerald/Teal to the primary design color #7BA67E */
+  --color-emerald-50: #F6F8F5;
+  --color-emerald-100: #E2ECE4;
+  --color-emerald-500: #7BA67E;   /* Natural tones primary green accent */
+  --color-emerald-600: #6B956E;   /* Natural tones primary dark hover */
+  --color-emerald-700: #57805A;   /* Active selection */
+  --color-emerald-800: #2D3A2E;   /* Absolute Forest header */
+  --color-emerald-950: #121813;
+
+  --color-teal-50: #F6F8F5;
+  --color-teal-100: #E2ECE4;
+  --color-teal-500: #7BA67E;
+  --color-teal-600: #6B956E;
+
+  /* Custom blue-green highlight for water from design specs */
+  --color-blue-500: #79A7D3;      /* Aesthetic soft lilac-blue for water hydration */
+  --color-blue-600: #5D8AB5;
+  
+  --color-indigo-50: #EBEFF5;
+  --color-indigo-500: #79A7D3;    /* Backup mapping for Indigo */
+  --color-indigo-600: #5D8AB5;
+
+  /* Custom highlight for heart frequency */
+  --color-rose-50: #FFF3F3;
+  --color-rose-500: #E68A8A;      /* Soft calm pinkish-red tone */
+  --color-rose-600: #CD7272;
+
+  /* Custom highlight for sleep milestone indices */
+  --color-violet-50: #F5F5FA;
+  --color-violet-500: #7B7BA6;    /* Soft dusty lavender-sleep violet */
+  --color-violet-600: #62628C;
+
+  /* Custom typography settings */
+  --font-sans: "Inter", "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-slate-50);
+  }
+}
